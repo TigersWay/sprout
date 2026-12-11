@@ -1,0 +1,14 @@
+---
+layout: content.webc
+---
+<div class="flex flex-col md:flex-row w-full flex-1 gap-8 items-stretch">
+  <aside class="sticky top-4 self-start">
+    <ul class="pl-0 list-none">
+      <li webc:for="item of collections[`docs-${lang}`]" :aria-current="item.url == ($data.canonical || page.url) ? 'page' : false"
+        class="border-r-2 pr-2 py-4 border-transparent aria-[current=page]:border-(--ink)">
+        <a :href="item.url" @text="item.data.title"></a>
+      </li>
+    </ul>
+  </aside>
+  <article @raw="content" class="prose-sprout docs flex-1 p-4"></article>
+</div>

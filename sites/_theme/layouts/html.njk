@@ -1,0 +1,19 @@
+<!doctype html>
+<!-- {{ pkg.name }} v{{ pkg.version }} | {{ pkg.license }} | {{ pkg.author | safe }} -->
+<html class="no-js" lang="{{ lang or defaultLanguage }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ title + ' | ' if title }}{{ site.title or (pkg.name + ' v' + pkg.version) }}</title>
+  <meta name="description" content="{{ meta.description[lang] }}">
+  <meta name="generator" content="Eleventy v{{ eleventy.version }}">
+  <link rel="canonical" href="{{ meta.url }}{{ canonical or page.url }}" />
+  <link rel="icon" type="image/svg+xml" href="/images/favicon.svg" />
+  <link rel="stylesheet" href="{{ assets['styles.css'] }}" />
+</head>
+<body>
+{{ content | safe }}
+  <script src="{{ assets['scripts.js'] }}" defer></script>
+  <script type="module">{% getBundle "js" %}</script>
+</body>
+</html>

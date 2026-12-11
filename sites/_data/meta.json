@@ -1,0 +1,8 @@
+{
+  "url": "https://sprout.tigersway.dev",
+  "description": {
+    "en": "Eleventy starter project with dummy content / Mock application for IoT and the smart home (Sprout), available in English, Spanish, and French",
+    "es": "Proyecto de inicio con Eleventy que incluye contenido de muestra / Aplicación simulada para el IoT y el hogar inteligente (Sprout), disponible en inglés, español y francés",
+    "fr": "Projet de démarrage Eleventy avec contenu fictif / Application de démonstration pour l’IoT et la maison intelligente (Sprout), disponible en anglais, espagnol et français"
+  }
+}

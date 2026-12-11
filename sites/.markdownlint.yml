@@ -1,0 +1,4 @@
+MD013: false # MD013/line-length: Line length
+MD033: false # MD033/no-inline-html: Inline HTML
+MD036: false # MD036/no-emphasis-as-heading
+MD041: false # MD041/first-line-heading/first-line-h1: First line in a file should be a top-level heading

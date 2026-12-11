@@ -1,0 +1,26 @@
+---
+layout: false
+eleventyExcludeFromCollections: true
+---
+<!doctype html>
+<!-- {{ pkg.name }} v{{ pkg.version }} | {{ pkg.license }} | {{ pkg.author | safe }} -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <noscript>
+    <meta http-equiv="refresh" content="0; url=/en/" />
+  </noscript>
+  <script>
+    const userLang = localStorage.getItem('userLanguage') || navigator.language || navigator.userLanguage;
+    if (userLang.startsWith('es')) window.location.href = "/es/";
+    else if (userLang.startsWith('fr')) window.location.href = "/fr/";
+    else window.location.href = "/en/";
+  </script>
+</head>
+<body>
+  <noscript>
+    <p>If you are not redirected automatically, follow this <a href="/en/">link to the new page</a>.</p>
+  </noscript>
+</body>
+</html>

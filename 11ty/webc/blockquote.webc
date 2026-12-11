@@ -1,0 +1,9 @@
+<figure webc:if="cite">
+  <blockquote :cite="cite">
+    <slot></slot>
+  </blockquote>
+  <figcaption>— <cite @text="cite"></cite></figcaption>
+</figure>
+<blockquote webc:if="!cite">
+  <slot></slot>
+</blockquote>

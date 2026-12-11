@@ -1,0 +1,7 @@
+---
+layout: html.njk
+---
+<sprout-header></sprout-header>
+<main @raw="content"></main>
+<sprout-footer></sprout-footer>
+<viewport-infos webc:if="isDev"></viewport-infos>

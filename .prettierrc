@@ -1,0 +1,9 @@
+{
+  "singleQuote": true,
+  "trailingComma": "none",
+  "arrowParens": "always",
+  "printWidth": 132,
+
+  "plugins": ["prettier-plugin-tailwindcss"],
+  "tailwindStylesheet": "sites/_theme/styles.css"
+}

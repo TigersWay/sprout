@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" stroke-linecap="round" stroke-linejoin="round" class="tl-container tl-theme__force-sRGB tl-theme__light" data-color-mode="light" style="background-color:transparent" viewBox="840 160 280 280">
+  <g transform="translate(840 160)">
+    <defs>
+      <clipPath id="a">
+        <path d="M0 0h280v280H0z"/>
+      </clipPath>
+    </defs>
+    <g clip-path="url(#a)">
+      <image width="680" height="400" href="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNjgwIiBoZWlnaHQ9IjQwMCIgdmlld0JveD0iMCAwIDY4MCA0MDAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgcm9sZT0iaW1nIj4KPHRpdGxlPklsbHVzdHJhdGlvbiBkdSBIdWIgU3Byb3V0PC90aXRsZT4KPGRlc2M+VW4gYm/DrnRpZXIgYXJyb25kaSBjcsOobWUgYXZlYyB1bmUgZmV1aWxsZSBzdHlsaXPDqWUgZW4gc29uIGNlbnRyZSwgdW5lIGFudGVubmUgZXQgdW5lIGRpb2RlIGQnw6l0YXQgb3JhbmdlPC9kZXNjPgo8cmVjdCB4PSIyNDAiIHk9IjE0MCIgd2lkdGg9IjIwMCIgaGVpZ2h0PSIxNDAiIHJ4PSIyNCIgZmlsbD0iI0Y1RjFFOCIgc3Ryb2tlPSIjMUI0MzMyIiBzdHJva2Utd2lkdGg9IjIiLz4KPGNpcmNsZSBjeD0iMzQwIiBjeT0iMjEwIiByPSIzNiIgZmlsbD0iIzJGOUU0NCIvPgo8cGF0aCBkPSJNMzQwIDE5MCBDIDM1OCAxOTcsIDM2MiAyMTIsIDM0MCAyMzIgQyAzMTggMjEyLCAzMjIgMTk3LCAzNDAgMTkwIFoiIGZpbGw9IiM5NUQ1QjIiLz4KPGxpbmUgeDE9IjM0MCIgeTE9IjE0MCIgeDI9IjM0MCIgeTI9IjEwMCIgc3Ryb2tlPSIjMUI0MzMyIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgo8Y2lyY2xlIGN4PSIzNDAiIGN5PSI5NSIgcj0iNiIgZmlsbD0iI0UwNzkzQyIvPgo8Y2lyY2xlIGN4PSI0MTAiIGN5PSIxNjAiIHI9IjUiIGZpbGw9IiMyRjlFNDQiLz4KPC9zdmc+" transform="translate(-200 -40)"/>
+    </g>
+  </g>
+</svg>

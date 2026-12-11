@@ -1,0 +1,25 @@
+<header>
+  <div>
+    <a :href="'/'+$data.lang+'/'">
+      <svg height="32" width="32" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 37.042 37.042">
+        <circle cx="18.837" cy="18.334" r="15.875" fill="#3e8e4f" />
+        <path fill="#f4f5ef" d="M18.837 9.868c5.821 3.175 7.938 8.466 0 18.256-7.937-9.79-5.82-15.081 0-18.256" />
+      </svg>
+      Sprout
+    </a>
+    <input type="checkbox" id="nav-toggle" class="nav-toggle" />
+    <label for="nav-toggle" class="nav-burger">
+      <span class="sr-only">Toggle navigation menu</span>
+      <span></span><span></span><span></span>
+    </label>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a :href="'/'+$data.lang+'/docs/'">Docs</a>
+      <a :href="'/'+$data.lang+'/blog/'">Blog</a>
+      <a href="https://github.com/tigersway/sprout" target="_blank">GitHub</a>
+      <span class="lang-switch">
+        <a webc:for="language of $data.languages" :href="'/'+language+'/'" :aria-current="language == $data.lang ? 'page' : false"
+          @text="language.toUpperCase()"></a>
+      </span>
+    </nav>
+  </div>
+</header>

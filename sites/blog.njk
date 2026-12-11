@@ -1,0 +1,11 @@
+---
+pagination: { data: languages, size: 1, alias: lang }
+permalink: "/{{ lang }}/blog/index.html"
+eleventyExcludeFromCollections: true
+layout: blog.webc
+eleventyComputed:
+  canonical: "{{ collections['blog-' + lang][0].url }}"
+  title: "{{ collections['blog-' + lang][0].data.title }}"
+  mood: "{{ collections['blog-' + lang][0].data.mood }}"
+---
+{{ collections['blog-' + lang][0].templateContent | safe }}

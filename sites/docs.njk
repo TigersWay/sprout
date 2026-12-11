@@ -1,0 +1,10 @@
+---
+pagination: { data: languages, size: 1, alias: lang }
+permalink: "/{{ lang }}/docs/index.html"
+eleventyExcludeFromCollections: true
+layout: docs.webc
+eleventyComputed:
+  canonical: "{{ collections['docs-' + lang][0].url }}"
+  title: "{{ collections['docs-' + lang][0].data.title }}"
+---
+{{ collections['docs-' + lang][0].templateContent | safe }}

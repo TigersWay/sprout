@@ -1,0 +1,20 @@
+# Windows & helpers, IDE & Personal preferences
+desktop.ini
+folder.ico
+.keep/
+
+# Dependency files & directories (p/npm/bun)
+node_modules/
+
+# Generic files & directories (VSCode/Cloudflare)
+*.code-workspace
+.env*
+!.env.example
+.wrangler/
+.dev.vars
+!.dev.vars.example
+
+# Current project's specific files & directories
+public/**
+
+!.gitkeep

@@ -1,0 +1,46 @@
+---js
+{
+  title: "Administration",
+  layout: "html.njk",
+  eleventyExcludeFromCollections: true,
+  permalink: (process.env.ELEVENTY_RUN_MODE !== 'build' ? '/admin/' : false)
+}
+---
+<main class="text-sm py-10 flex flex-col gap-10">
+
+  <h1 class="text-xl font-bold">Collections</h1>
+
+{%- for language in languages %}
+  <section class="px-4 py-2 border">
+    <details>
+      <summary>
+        <h2 class="inline m-0 text-base font-bold">docs-{{ language }}</h2>
+      </summary>
+      <table class="admin">
+{%- for item in collections['docs-'+language] %}
+        <tr>
+          <td>{{ item.data.order }}</td>
+          <td>{{ item.data.title }}</td>
+          <td>{{ item.url }}</td>
+        </tr>
+{%- endfor %}
+      </table>
+    </details>
+    <details>
+      <summary>
+        <h2 class="inline m-0 text-base font-bold">blog-{{ language }}</h2>
+      </summary>
+      <table class="admin">
+{%- for item in collections['blog-'+language] %}
+        <tr>
+          <td>{{ item.data.title }}</td>
+          <td>{{ item.data.date | dateOnly }}</td>
+          <td>{{ item.url }}</td>
+        </tr>
+{%- endfor %}
+      </table>
+    </details>
+  </section>
+{%- endfor %}
+
+</main>
