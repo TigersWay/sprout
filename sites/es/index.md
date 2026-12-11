@@ -11,8 +11,8 @@ eleventyExcludeFromCollections: true
     <em>ligeramente</em> demasiado en serio.
   </p>
   <div class="mt-8 flex justify-center gap-4">
-    <a href="/{{ page.lang }}/docs/getting-started/" class="rounded-(--radius) bg-(--leaf-dark) px-6 py-3 font-semibold text-white hover:bg-(--leaf-dark)">Primeros pasos — es fácil, lo prometemos</a>
-    <a href="/{{ page.lang }}/blog/" class="rounded-(--radius) border border-(--border) bg-(--surface) px-6 py-3 font-semibold text-(--ink) hover:bg-(--sage-soft)">Leer nuestras confesiones</a>
+    <a href="/{{ lang }}/docs/getting-started/" class="rounded-(--radius) bg-(--leaf-dark) px-6 py-3 font-semibold text-white hover:bg-(--leaf-dark)">Primeros pasos — es fácil, lo prometemos</a>
+    <a href="/{{ lang }}/blog/" class="rounded-(--radius) border border-(--border) bg-(--surface) px-6 py-3 font-semibold text-(--ink) hover:bg-(--sage-soft)">Leer nuestras confesiones</a>
   </div>
   <p class="mt-4 text-xs italic text-(--ink-soft)">Ninguna planta resultó herida durante la creación de este sitio. La suculenta, en cambio, ya se había ido.</p>
 </section>

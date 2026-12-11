@@ -11,8 +11,8 @@ eleventyExcludeFromCollections: true
     <em>slightly</em> too seriously.
   </p>
   <div class="mt-8 flex justify-center gap-4">
-    <a href="/{{ page.lang }}/docs/getting-started/" class="rounded-(--radius) bg-(--leaf-dark) px-6 py-3 font-semibold text-white hover:bg-(--leaf-dark)">Get started — it's easy, we promise</a>
-    <a href="/{{ page.lang }}/blog/" class="rounded-(--radius) border border-(--border) bg-(--surface) px-6 py-3 font-semibold text-(--ink) hover:bg-(--sage-soft)">Read our confessions</a>
+    <a href="/{{ lang }}/docs/getting-started/" class="rounded-(--radius) bg-(--leaf-dark) px-6 py-3 font-semibold text-white hover:bg-(--leaf-dark)">Get started — it's easy, we promise</a>
+    <a href="/{{ lang }}/blog/" class="rounded-(--radius) border border-(--border) bg-(--surface) px-6 py-3 font-semibold text-(--ink) hover:bg-(--sage-soft)">Read our confessions</a>
   </div>
   <p class="mt-4 text-xs italic text-(--ink-soft)">No plants were harmed in the making of this website. The monstera was already gone.</p>
 </section>

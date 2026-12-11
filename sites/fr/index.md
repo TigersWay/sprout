@@ -11,8 +11,8 @@ eleventyExcludeFromCollections: true
     <em>légèrement</em> trop au sérieux.
   </p>
   <div class="mt-8 flex justify-center gap-4">
-    <a href="/{{ page.lang }}/docs/getting-started/" class="rounded-(--radius) bg-(--leaf-dark) px-6 py-3 font-semibold text-white hover:bg-(--leaf-dark)">Premiers pas — c'est facile, promis</a>
-    <a href="/{{ page.lang }}/blog/" class="rounded-(--radius) border border-(--border) bg-(--surface) px-6 py-3 font-semibold text-(--ink) hover:bg-(--sage-soft)">Lire nos confessions</a>
+    <a href="/{{ lang }}/docs/getting-started/" class="rounded-(--radius) bg-(--leaf-dark) px-6 py-3 font-semibold text-white hover:bg-(--leaf-dark)">Premiers pas — c'est facile, promis</a>
+    <a href="/{{ lang }}/blog/" class="rounded-(--radius) border border-(--border) bg-(--surface) px-6 py-3 font-semibold text-(--ink) hover:bg-(--sage-soft)">Lire nos confessions</a>
   </div>
   <p class="mt-4 text-xs italic text-(--ink-soft)">Aucune plante n'a été blessée pendant la fabrication de ce site. Le ficus, lui, était déjà parti.</p>
 </section>
