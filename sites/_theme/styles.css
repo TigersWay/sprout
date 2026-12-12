@@ -23,7 +23,7 @@
 
 @layer base {
   body {
-    @apply flex min-h-screen flex-col font-sans;
+    @apply flex min-h-screen flex-col font-sans text-(--ink);
   }
   header {
     @apply bg-(--ink) text-(--paper);
@@ -69,6 +69,12 @@
   }
   main {
     @apply mx-auto flex w-full max-w-5xl flex-1 flex-col px-4 py-4;
+    .card {
+      @apply rounded-(--radius) border border-(--border) bg-(--surface);
+    }
+    .eyebrow {
+      @apply text-sm font-semibold tracking-widest text-(--leaf-dark) uppercase;
+    }
   }
   footer {
     @apply bg-(--ink) text-(--paper);
@@ -90,19 +96,19 @@ table.admin td {
 @layer components {
   .prose-sprout {
     --accent: var(--leaf-dark);
-    @apply max-w-prose leading-relaxed text-(--ink);
+    @apply max-w-prose leading-relaxed;
 
     > * + * {
       @apply mt-4;
     }
     h2 {
-      @apply scroll-mt-20 text-2xl font-bold text-(--ink);
+      @apply scroll-mt-20 text-2xl font-bold;
     }
     h2:not(:first-child) {
       @apply mt-10;
     }
     h3 {
-      @apply mt-8 text-xl font-bold text-(--ink);
+      @apply mt-8 text-xl font-bold;
     }
     a {
       @apply text-(--accent) underline underline-offset-2;

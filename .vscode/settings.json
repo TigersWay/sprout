@@ -3,11 +3,12 @@
   "npm.scriptRunner": "bun",
 
   "cSpell.language": "en,es,fr",
-  "cSpell.words": ["fraunces", "humanstxt", "Insértalo", "monstera", "noscript", "plex", "robotstxt", "wght"],
+  "cSpell.words": ["fraunces", "humanstxt", "Insértalo", "memoriam", "monstera", "noscript", "plex", "robotstxt", "wght"],
 
   "files.associations": {
     "*.css": "tailwindcss"
   },
+  "html.format.wrapLineLength": 180,
 
   "material-icon-theme.folders.associations": {
     "en": "../../../../icons/en",

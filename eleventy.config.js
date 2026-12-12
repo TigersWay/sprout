@@ -1,4 +1,5 @@
 import webc from '@11ty/eleventy-plugin-webc';
+import colors from 'yoctocolors';
 
 import assetPipeline from './11ty/plugins/asset-pipeline.js';
 import minify from './11ty/plugins/html-minify.js';
@@ -37,6 +38,20 @@ export default async function (eleventyConfig) {
     eleventyConfig.addCollection(`blog-${language}`, (collectionApi) =>
       collectionApi.getFilteredByTags(language, 'blog').sort((a, b) => b.date - a.date)
     );
+  }
+
+  // eleventyConfig.setServerOptions({ logLevel: 'silent' }); // Turns off all node console output (Dev Server v3.0.0-alpha.18)
+
+  // Dev server: `logLevel: 'silent'` mutes the per-file chatter (Tailwind/esbuild rewrite assets on every edit),
+  // but it also mutes the "Server at ..." line. `messageOnStart` is still called when silent (only its return
+  // value goes through the muted logger), so we print the URL ourselves: once, with the real port.
+  if (isDev) {
+    eleventyConfig.setServerOptions({
+      logLevel: 'silent',
+      messageOnStart: ({ localhostUrl }) => {
+        console.log(`\n  ${colors.green('➜')}  Local: ${colors.cyan(localhostUrl)}\n`);
+      }
+    });
   }
 }
 

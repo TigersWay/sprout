@@ -1,0 +1,208 @@
+---
+eleventyExcludeFromCollections: true
+---
+<section class="py-16 text-center">
+  <p class="eyebrow">Smart plant care, sin culpa</p>
+  <h1 class="mt-4 text-5xl font-bold">Tus plantas marcaron tu número. <span class="text-(--leaf)">Quieren hablar.</span></h1>
+  <p class="mx-auto mt-6 max-w-2xl text-lg text-(--ink-soft)">
+    Sprout es la pequeña app de hogar inteligente que riega, vigila y regaña (con cariño) a tus plantas por ti.
+    Nació de una suculenta muerta en la oficina, impulsada por Sensor Sticks y un Hub que se toma su trabajo
+    <em>ligeramente</em> demasiado en serio.
+  </p>
+  <div class="mt-8 flex justify-center gap-4">
+    <a :href="`/${lang}/docs/getting-started/`" class="rounded-(--radius) bg-(--leaf-dark) px-6 py-3 font-semibold text-white hover:bg-(--ink)">Primeros pasos — es fácil, lo
+      prometemos</a>
+    <a :href="`/${lang}/blog/`" class="rounded-(--radius) border border-(--border) bg-(--surface) px-6 py-3 font-semibold hover:bg-(--sage-soft)">Leer nuestras confesiones</a>
+  </div>
+  <p class="mt-4 text-xs italic text-(--ink-soft)">Ninguna planta resultó herida durante la creación de este sitio. La suculenta, en cambio, ya se había ido.</p>
+</section>
+
+<section class="grid gap-10 py-12 sm:grid-cols-2 sm:items-center">
+  <div>
+    <p class="eyebrow">La app</p>
+    <h2 class="mt-2 text-3xl font-bold">Un panel que tus plantas construirían, si tuvieran pulgares</h2>
+    <p class="mt-4 text-(--ink-soft)">Cada planta tiene su propia ficha: humedad del suelo, exposición a la luz, temperatura de la habitación y un indicador de ánimo que va de
+      «floreciendo» a «redactando una carta de queja muy enérgica».</p>
+    <ul class="mt-6 space-y-3">
+      <li class="flex items-start gap-2"><span class="text-(--leaf)">✔</span> Líneas de tiempo por planta, para repasar cada error con todo lujo de detalles</li>
+      <li class="flex items-start gap-2"><span class="text-(--leaf)">✔</span> Modo vacaciones que riega según lo programado — casi siempre</li>
+      <li class="flex items-start gap-2"><span class="text-(--leaf)">✔</span> Compatibilidad con Matter, porque tus plantas merecen unirse a tu hogar inteligente como todo el mundo
+      </li>
+    </ul>
+    <a :href="`/${lang}/docs/`" class="mt-6 inline-block font-semibold text-(--leaf-dark) hover:text-(--leaf)">Explorar la documentación →</a>
+  </div>
+  <img src="/images/sprout.png" alt="El panel de la app Sprout con fichas de plantas, lecturas de sensores y un calendario de riego" width="320" height="480" loading="lazy"
+    decoding="async" class="mx-auto card shadow-sm">
+</section>
+
+<h2 class="sr-only">Lo que Sprout hace por tus plantas</h2>
+
+<section class="grid gap-6 py-12 sm:grid-cols-3">
+  <div class="card p-6">
+    <h3 class="text-xl font-bold">🌿 Sensor Sticks</h3>
+    <p class="mt-2 text-(--ink-soft)">Humedad, luz, temperatura. Entiérralo hasta la línea blanca — al Stick no le gustan los excesos, como a tu suculenta.</p>
+  </div>
+  <div class="card p-6">
+    <h3 class="text-xl font-bold">🧠 El Sprout Hub</h3>
+    <p class="mt-2 text-(--ink-soft)">Recoge los datos por Wi-Fi y Zigbee, y luego toma decisiones por ti. Lo cual, seamos honestos, es una buena noticia para tus plantas.</p>
+  </div>
+  <div class="card p-6">
+    <h3 class="text-xl font-bold">💬 Alertas pasivo-agresivas</h3>
+    <p class="mt-2 text-(--ink-soft)"><span class="italic">«Tu tierra está más seca que tu sentido del humor. Riégala.»</span> Es una notificación, pero también una oportunidad de
+      crecer.</p>
+  </div>
+</section>
+
+<section class="py-12">
+  <h2 class="text-center text-3xl font-bold">El hardware, en palabras sencillas</h2>
+  <p class="mx-auto mt-2 max-w-xl text-center text-(--ink-soft)">Tres dispositivos. Sin suscripción. Sin «nivel premium de riego».</p>
+  <div class="mt-8 grid gap-6 sm:grid-cols-3">
+    <figure class="card text-center flex flex-col justify-center p-2">
+      <img src="/images/hub.svg" alt="Ilustración del Sprout Hub" width="96" height="96" loading="lazy" decoding="async" class="mx-auto">
+      <figcaption class="mt-4">
+        <h3 class="text-lg font-bold">Sprout Hub</h3>
+        <p class="mt-1 text-sm text-(--ink-soft)">Wi-Fi + Zigbee, USB-C, almacenamiento local primero. Los datos de tus plantas no salen de tu red salvo que tú lo digas.</p>
+      </figcaption>
+    </figure>
+    <figure class="card text-center flex flex-col justify-center p-2">
+      <img src="/images/sensor-stick.svg" alt="Ilustración de un Sensor Stick" width="96" height="96" loading="lazy" decoding="async" class="mx-auto">
+      <figcaption class="mt-4">
+        <h3 class="text-lg font-bold">Sensor Stick</h3>
+        <p class="mt-1 text-sm text-(--ink-soft)">Humedad, luz, temperatura. La batería dura un año entero, o hasta que tu gato lo descubra.</p>
+      </figcaption>
+    </figure>
+    <figure class="card text-center flex flex-col justify-center p-2">
+      <img src="/images/smart-valve.svg" alt="Ilustración de una Smart Valve" width="96" height="96" loading="lazy" decoding="async" class="mx-auto">
+      <figcaption class="mt-4">
+        <h3 class="text-lg font-bold">Smart Valve</h3>
+        <p class="mt-1 text-sm text-(--ink-soft)">Se enrosca en cualquier grifo estándar. Riega exactamente lo que se le indica — como nos enseñó el incidente de las 400 plantas.
+        </p>
+      </figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="grid gap-10 py-12 sm:grid-cols-2 sm:items-center">
+  <img src="/images/monstera.png" alt="In memoriam: la suculenta de la oficina cuyo fallecimiento dio origen a todo el proyecto Sprout" width="480" height="480" loading="lazy"
+    decoding="async" class="mx-auto card shadow-sm">
+  <div>
+    <p class="eyebrow">La historia de origen</p>
+    <h2 class="mt-2 text-3xl font-bold">Todo empezó con una suculenta muy, muy muerta</h2>
+    <p class="mt-4 text-(--ink-soft)">Todo buen producto de hogar inteligente nace de un fracaso. El nuestro fue una preciosa suculenta de oficina, regada con entusiasmo por todos
+      y por lo tanto por nadie. Sprout existe para que ninguna planta vuelva a morir de responsabilidad colectiva.</p>
+    <a :href="`/${lang}/blog/01-origin-story/`" class="mt-6 inline-block font-semibold text-(--leaf-dark) hover:text-(--leaf)">Leer la confesión completa →</a>
+  </div>
+</section>
+
+<section class="grid gap-10 py-12 sm:grid-cols-2 sm:items-center">
+  <div>
+    <p class="eyebrow">Automatizaciones</p>
+    <h2 class="mt-2 text-3xl font-bold">Automatizaciones que sí se pueden leer</h2>
+    <p class="mt-4 text-(--ink-soft)">Ni espaguetis de nodos ni lenguajes propietarios. Una automatización es un pequeño archivo YAML que vive en tu Hub, versionado en git como
+      cualquier cosa sensata.</p>
+    <a :href="`/${lang}/docs/automations/`" class="mt-6 inline-block font-semibold text-(--leaf-dark) hover:text-(--leaf)">Documentación de automatizaciones →</a>
+  </div>
+  <pre class="overflow-x-auto rounded-(--radius) border border-(--border) bg-(--ink) p-5 font-mono text-xs leading-relaxed text-(--sage)"><code>automation:
+  name: Gerald, el helecho necesitado
+  trigger:
+    sensor: fern-stick
+    below: 30% moisture
+  action:
+    - valve: kitchen-tap
+      seconds: 12
+    - notify:
+        tone: gentle
+        message: "Gerald ha bebido. De nada."</code></pre>
+</section>
+
+<section class="grid grid-cols-2 gap-6 rounded-(--radius) bg-(--ink) p-10 text-center text-(--paper) sm:grid-cols-4">
+  <div>
+    <p class="font-serif text-4xl font-bold text-(--sage)">37.412</p>
+    <p class="mt-1 text-sm text-(--paper)/70">plantas prosperando ahora mismo</p>
+  </div>
+  <div>
+    <p class="font-serif text-4xl font-bold text-(--sage)">99,98 %</p>
+    <p class="mt-1 text-sm text-(--paper)/70">de disponibilidad de riego</p>
+  </div>
+  <div>
+    <p class="font-serif text-4xl font-bold text-(--sage)">4 min</p>
+    <p class="mt-1 text-sm text-(--paper)/70">de media para perdonar a la app</p>
+  </div>
+  <div>
+    <p class="font-serif text-4xl font-bold text-(--sage)">1</p>
+    <p class="mt-1 text-sm text-(--paper)/70">suculenta perdida<br />(antes del lanzamiento, llorada a diario)</p>
+  </div>
+</section>
+
+<section class="py-12">
+  <h2 class="text-center text-3xl font-bold">Lo que dicen los padres de plantas</h2>
+  <div class="mt-8 grid gap-6 sm:grid-cols-3">
+    <blockquote class="card p-6">
+      <p class="italic">«Mi albahaca me escribió una nota de agradecimiento. Lo comprobé: Sprout no hace eso. Mi albahaca sí.»</p>
+      <cite class="mt-3 block text-sm text-(--ink-soft)">— Marianne, Portland · <span class="italic">12 hierbas aromáticas, 1 brote engreído</span></cite>
+    </blockquote>
+    <blockquote class="card p-6">
+      <p class="italic">«La app calificó a mi helecho de “dramático pero recuperable”. Tenía razón. Nunca me había sentido tan comprendido por un Hub.»</p>
+      <cite class="mt-3 block text-sm text-(--ink-soft)">— Kurt, Manchester · <span class="italic">balcón, ya sin inundar</span></cite>
+    </blockquote>
+    <blockquote class="card p-6">
+      <p class="italic">«Compré dos Sensor Sticks. Ahora tengo once. No entiendo muy bien cómo ha pasado.»</p>
+      <cite class="mt-3 block text-sm text-(--ink-soft)">— Sofía, Austin · <span class="italic">11 sticks, 3 plantas, 1 misterio</span></cite>
+    </blockquote>
+  </div>
+</section>
+
+<section class="rounded-(--radius) bg-(--sage-soft) p-8 text-center">
+  <p class="mx-auto max-w-xl font-serif text-2xl italic">
+    «Hola, soy Sprout, y parece que tienes un problema con tus suculentas.»
+  </p>
+  <p class="mt-2 text-sm text-(--ink-soft)">— la app, 30 segundos después de la instalación. Lo asumimos.</p>
+</section>
+
+<section class="py-12">
+  <h2 class="text-center text-3xl font-bold">Preguntas frecuentes, respondidas con honestidad</h2>
+  <div class="mx-auto mt-8 max-w-2xl divide-y divide-(--border)">
+    <details class="py-4">
+      <summary class="cursor-pointer font-semibold">¿Necesito el Hub si solo tengo una planta?</summary>
+      <p class="mt-3 text-(--ink-soft)">Técnicamente no. Pero esa planta es justo el tipo de individuo poco vigilado que nos preocupa. Además, el Hub es donde vive la personalidad.
+      </p>
+    </details>
+    <details class="py-4">
+      <summary class="cursor-pointer font-semibold">¿Mis datos se envían a la nube?</summary>
+      <p class="mt-3 text-(--ink-soft)">Solo si lo activas. Sprout prioriza lo local: las lecturas se quedan en tu Hub. La sincronización en la nube es opcional y existe sobre todo
+        para que también puedan hacerte sentir culpable desde el trabajo.</p>
+    </details>
+    <details class="py-4">
+      <summary class="cursor-pointer font-semibold">¿Qué pasa si se va la luz?</summary>
+      <p class="mt-3 text-(--ink-soft)">El Hub guarda todo en un búfer y se reconecta solo. Tus plantas no notarán nada, pero la app lo sacará a relucir más tarde, seguro.</p>
+    </details>
+    <details class="py-4">
+      <summary class="cursor-pointer font-semibold">¿De verdad no hay suscripción?</summary>
+      <p class="mt-3 text-(--ink-soft)">De verdad. Compras el hardware y Sprout funciona. Ganamos dinero a la antigua usanza: tú se lo cuentas a tus amigos y compras un cuarto
+        Sensor Stick.</p>
+    </details>
+    <details class="py-4">
+      <summary class="cursor-pointer font-semibold">¿Puedo desactivar el tono pasivo-agresivo?</summary>
+      <p class="mt-3 text-(--ink-soft)">Puedes suavizarlo a «comprensivo». No puedes hacerlo entusiasta. Sprout tiene sus estándares.</p>
+    </details>
+  </div>
+</section>
+
+<section class="py-12">
+  <div class="grid gap-10 sm:grid-cols-3">
+    <div>
+      <h2 class="text-2xl font-bold"><a :href="`/${lang}/docs/`" class="hover:text-(--leaf)">📘 Docs →</a>
+      </h2>
+      <ul class="mt-4 space-y-2">
+        <li webc:for="item of collections['docs-'+lang]"><a class="text-(--ink-soft) hover:text-(--leaf)" :href="item.url" @text="item.data.title"></a></li>
+      </ul>
+    </div>
+    <div class="sm:col-span-2">
+      <h2 class="text-2xl font-bold"><a :href="`/${lang}/blog/`" class="hover:text-(--leaf)">🌱 Desde el blog →</a></h2>
+      <ul class="mt-4 space-y-2">
+        <li webc:for="item of collections['blog-'+lang]"><a class="text-(--ink-soft) hover:text-(--leaf)" :href="item.url" @text="item.data.title"></a><span class="text-xs italic"
+            @text="` (${dateOnly(item.date)})`"></span></li>
+      </ul>
+    </div>
+  </div>
+</section>
