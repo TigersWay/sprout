@@ -4,7 +4,7 @@ permalink: "/{{ lang }}/blog/index.html"
 eleventyExcludeFromCollections: true
 layout: blog.webc
 eleventyComputed:
-  title: "{{ collections['blog-' + lang][0].data.title }}"
+  title: "{{ collections['blog-' + lang][0].data.title | safe }}"
   canonical: "{{ collections['blog-' + lang][0].url }}"
   postDate: "{{ collections['blog-' + lang][0].data.date | dateOnly }}"
   mood: "{{ collections['blog-' + lang][0].data.mood }}"

@@ -1,6 +1,7 @@
 import webc from '@11ty/eleventy-plugin-webc';
 import colors from 'yoctocolors';
 
+import cdnCgiImage from 'cdn-cgi-image-dev/eleventy';
 import assetPipeline from './11ty/plugins/asset-pipeline.js';
 import minify from './11ty/plugins/html-minify.js';
 import yaml from './11ty/plugins/yaml.js';
@@ -13,6 +14,7 @@ export const isDev = process.env.ELEVENTY_RUN_MODE !== 'build';
 /** @param {import("@11ty/eleventy").UserConfig} eleventyConfig */
 export default async function (eleventyConfig) {
   // Plugins
+  eleventyConfig.addPlugin(cdnCgiImage, { roots: ['sites'] });
   eleventyConfig.addPlugin(webc, { components: ['sites/_theme/webc/**/*.webc', '11ty/webc/**/*.webc'] });
   eleventyConfig.addPlugin(assetPipeline);
   eleventyConfig.addPlugin(minify);

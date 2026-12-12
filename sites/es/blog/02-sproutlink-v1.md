@@ -10,7 +10,7 @@ En aquel momento Zigbee ya existía, pero ningún stack encajaba con nuestras re
 
 Así que diseñamos SproutLink como una capa de aplicación sobre 802.15.4, con tres prioridades: consumo energético mínimo, resiliencia de la red mesh (un sensor puede retransmitir los datos de otro), y un proceso de emparejamiento que nunca pide al usuario una contraseña técnica.
 
-<img src="/images/sproutlink.png" alt="Sprint v1" class="mx-auto">
+<img src="/cdn-cgi/image/f=auto/images/sproutlink.png" alt="Sprint v1" class="mx-auto">
 
 El sprint v1.0 duró seis semanas. Rompimos tres prototipos de Hub, reescribimos el algoritmo de enrutamiento mesh dos veces, y descubrimos — un poco tarde — que un microondas puede aislar completamente a un Sensor Stick del resto de la red.
 

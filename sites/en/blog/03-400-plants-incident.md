@@ -8,7 +8,7 @@ It happened on a Friday afternoon — the classic time slot for production incid
 
 It wasn't.
 
-<img src="/images/incident.png" alt="Staging incident" class="mx-auto">
+<img src="/cdn-cgi/image/f=auto/images/incident.png" alt="Staging incident" class="mx-auto">
 
 A misconfigured environment variable pointed our test script at the real database. The script's job was to trigger a 30-second watering cycle on "a few demo devices." Except it interpreted "a few" as "every device currently online" — roughly 400 Smart Valves, at real users' homes, on a Friday at 5:03 PM.
 

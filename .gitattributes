@@ -1,0 +1,6 @@
+*.md linguist-detectable
+*.md -linguist-documentation
+README.md linguist-documentation
+CHANGELOG.md linguist-documentation
+
+*.webc linguist-language=html

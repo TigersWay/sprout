@@ -6,7 +6,7 @@ mood: fun
 
 Todo empezó con una suculenta. No cualquier suculenta — la de la oficina, regalo de un cliente satisfecho, símbolo no oficial de nuestra "cultura empresarial sana y sostenible".
 
-<img src="/images/monstera.png" alt="origin-story" class="mx-auto">
+<img src="/cdn-cgi/image/f=auto/images/monstera.png" alt="origin-story" class="mx-auto">
 
 Murió en seis semanas.
 

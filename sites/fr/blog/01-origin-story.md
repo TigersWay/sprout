@@ -6,7 +6,7 @@ mood: fun
 
 Tout a commencé avec un ficus. Pas n'importe quel ficus — celui du bureau, offert par un client satisfait, symbole officieux de notre "culture d'entreprise saine et durable".
 
-<img src="/images/monstera.png" alt="origin-story" class="mx-auto">
+<img src="/cdn-cgi/image/f=auto/images/monstera.png" alt="origin-story" class="mx-auto">
 
 Il est mort en six semaines.
 

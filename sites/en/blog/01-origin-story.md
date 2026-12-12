@@ -6,7 +6,7 @@ mood: fun
 
 It all started with a monstera. Not just any monstera — the one in the office, a gift from a happy client, unofficial symbol of our "healthy, sustainable company culture."
 
-<img src="/images/monstera.png" alt="origin-story" class="mx-auto">
+<img src="/cdn-cgi/image/f=auto/images/monstera.png" alt="origin-story" class="mx-auto">
 
 It died in six weeks.
 

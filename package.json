@@ -25,6 +25,7 @@
     "@11ty/eleventy": "^4.0.0-alpha.13",
     "@11ty/eleventy-plugin-webc": "^0.11.2",
     "@tailwindcss/postcss": "^4.3.5",
+    "cdn-cgi-image-dev": "^0.2.0",
     "esbuild": "^0.28.2",
     "html-minifier": "^5.5.3",
     "prettier": "^3.10.2",
