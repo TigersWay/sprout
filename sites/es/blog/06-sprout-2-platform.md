@@ -6,7 +6,7 @@ mood: serious
 
 Con la versión 2.0 quisimos cambiar la naturaleza de Sprout: pasar de una app cerrada a una verdadera plataforma, donde la comunidad pueda construir sus propias automatizaciones y compartirlas.
 
-<img src="/cdn-cgi/image/f=auto/images/sprout.png" alt="Community" class="mx-auto">
+![Community =320x480](/cdn-cgi/image/f=auto/images/sprout.png){.mx-auto}
 
 Tres cambios principales:
 

@@ -6,7 +6,7 @@ mood: serious
 
 With version 2.0, we wanted to change what Sprout fundamentally was: moving from a closed app to a real platform, where the community can build and share their own automations.
 
-<img src="/cdn-cgi/image/f=auto/images/sprout.png" alt="Community" class="mx-auto">
+![Community =320x480](/cdn-cgi/image/f=auto/images/sprout.png){.mx-auto}
 
 Three major changes:
 

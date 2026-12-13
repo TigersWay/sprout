@@ -3,7 +3,7 @@
   "npm.scriptRunner": "bun",
 
   "cSpell.language": "en,es,fr",
-  "cSpell.words": ["fraunces", "humanstxt", "Insértalo", "memoriam", "monstera", "noscript", "plex", "robotstxt", "wght"],
+  "cSpell.words": ["fraunces", "humanstxt", "Insértalo", "mdit", "memoriam", "monstera", "noscript", "plex", "robotstxt", "wght"],
 
   "files.associations": {
     "*.css": "tailwindcss"

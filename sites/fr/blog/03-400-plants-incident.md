@@ -8,7 +8,7 @@ C'est arrivé un vendredi après-midi, l'heure classique des incidents de produc
 
 Il ne l'était pas.
 
-<img src="/cdn-cgi/image/f=auto/images/incident.png" alt="Staging incident" class="mx-auto">
+![Staging incident = 720x480](/cdn-cgi/image/f=auto/images/incident.png){.mx-auto}
 
 Une variable d'environnement mal configurée a fait pointer notre script de test vers la base de données réelle. Le script, lui, avait pour mission de déclencher un arrosage de 30 secondes sur "quelques appareils de démonstration". Sauf qu'il a interprété "quelques" comme "tous les appareils actuellement en ligne" — soit environ 400 Smart Valves, chez de vrais utilisateurs, un vendredi à 17h03.
 

@@ -7,6 +7,9 @@ import minify from './11ty/plugins/html-minify.js';
 import yaml from './11ty/plugins/yaml.js';
 import filters from './11ty/filters.js';
 
+import { imgSize } from '@mdit/plugin-img-size';
+import { attrs } from '@mdit/plugin-attrs';
+
 import languages from './sites/_data/languages.js';
 
 export const isDev = process.env.ELEVENTY_RUN_MODE !== 'build';
@@ -19,6 +22,9 @@ export default async function (eleventyConfig) {
   eleventyConfig.addPlugin(assetPipeline);
   eleventyConfig.addPlugin(minify);
   eleventyConfig.addPlugin(yaml);
+
+  // Markdown plugins
+  eleventyConfig.amendLibrary('md', (mdLib) => mdLib.use(imgSize).use(attrs));
 
   // Filters
   eleventyConfig.addFilter('dateOnly', filters.dateOnly);

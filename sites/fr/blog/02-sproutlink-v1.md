@@ -10,7 +10,7 @@ Avant de parler d'intégrations Matter ou HomeKit, il faut revenir sur une déci
 
 On a donc conçu SproutLink comme une couche applicative au-dessus de 802.15.4, avec trois priorités : consommation énergétique minimale, résilience du mesh (un capteur peut relayer les données d'un autre), et un protocole de pairing qui ne demande jamais de mot de passe technique à l'utilisateur.
 
-<img src="/cdn-cgi/image/f=auto/images/sproutlink.png" alt="Sprint v1" class="mx-auto">
+![Sprint v1 =720x480](/cdn-cgi/image/f=auto/images/sproutlink.png){.mx-auto}
 
 Le sprint v1.0 a duré six semaines. On a cassé trois prototypes de Hub, réécrit l'algorithme de routage mesh deux fois, et découvert — un peu tard — qu'un four à micro-ondes peut complètement isoler un Sensor Stick du reste du réseau.
 

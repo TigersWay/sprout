@@ -8,7 +8,7 @@ Ocurrió un viernes por la tarde, la hora clásica de los incidentes de producci
 
 No lo estaba.
 
-<img src="/cdn-cgi/image/f=auto/images/incident.png" alt="Staging incident" class="mx-auto">
+![Staging incident = 720x480](/cdn-cgi/image/f=auto/images/incident.png){.mx-auto}
 
 Una variable de entorno mal configurada hizo que nuestro script de pruebas apuntara a la base de datos real. El script tenía la misión de activar un riego de 30 segundos en "algunos dispositivos de demostración". Pero interpretó "algunos" como "todos los dispositivos actualmente conectados" — unas 400 Smart Valves, en casa de usuarios reales, un viernes a las 17:03.
 
