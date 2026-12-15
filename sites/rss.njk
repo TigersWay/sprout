@@ -1,0 +1,26 @@
+---
+pagination: { data: languages, size: 1, alias: lang }
+permalink: "/{{ lang }}/blog/rss.xml"
+eleventyExcludeFromCollections: true
+layout: false
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Sprout — Blog</title>
+    <link>{{ meta.url }}/{{ lang }}/blog/</link>
+    <description>{{ meta.description[lang] }}</description>
+    <language>{{ lang }}</language>
+    <lastBuildDate>{{ collections['blog-' + lang][0].date | rfc822 }}</lastBuildDate>
+    <atom:link href="{{ meta.url }}/{{ lang }}/blog/rss.xml" rel="self" type="application/rss+xml" />
+{%- for post in collections['blog-' + lang] %}
+    <item>
+      <title>{{ post.data.title }}</title>
+      <link>{{ meta.url }}{{ post.url }}</link>
+      <guid isPermaLink="true">{{ meta.url }}{{ post.url }}</guid>
+      <pubDate>{{ post.date | rfc822 }}</pubDate>
+      <description>{{ post.templateContent | absoluteUrls(meta.url) }}</description>
+    </item>
+{%- endfor %}
+  </channel>
+</rss>

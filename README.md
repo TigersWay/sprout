@@ -12,6 +12,9 @@
 - **Custom asset pipeline** ([`11ty/plugins/asset-pipeline.js`](11ty/plugins/asset-pipeline.js)): esbuild bundling of JS + CSS, Tailwind via PostCSS inside esbuild, unused CSS custom-property pruning, content-hashed filenames in production, and a global `assets` data object to inject the hashed URLs in templates
 - **Font preloading done right**: hashed woff2 URLs from Fontsource variable fonts (Fraunces, Inter, IBM Plex Mono) resolved at build time via the `assets` global — zero CLS, no hardcoded hashes
 - **HTML minification** and empty-bundle stripping in production ([`11ty/plugins/html-minify.js`](11ty/plugins/html-minify.js))
+- **Custom 404 pages**, one per language (`/en/404.html`, …) plus a root `/404.html`: with `not_found_handling: "404-page"`, Cloudflare serves the nearest `404.html` up the URL path ([`sites/404.njk`](sites/404.njk), strings in [`sites/_data/notFound.js`](sites/_data/notFound.js))
+- **`sitemap.xml`** with `hreflang` alternates (and `x-default`) generated from the `sitemap` collection in `eleventy.config.js`; translations are matched by path. `robots.txt` points to it
+- **RSS 2.0 feed per language** (`/en/blog/rss.xml`, `/es/…`, `/fr/…`) with full content and absolute URLs, advertised in `<head>` for feed readers
 - Static hosting on **Cloudflare Workers** (static assets) with long-lived caching headers
 
 ## Main dependencies
@@ -35,7 +38,7 @@
 │   ├── _data/                 # languages, site meta
 │   ├── _theme/                # layouts (webc/njk), styles, scripts, static files
 │   ├── en/ es/ fr/            # localized content: homepages, blog, docs
-│   └── *.njk                  # pagination-driven indexes (blog, docs)
+│   └── *.njk                  # pagination-driven indexes (blog, docs), 404, rss, sitemap, robots
 ├── eleventy.config.js
 └── wrangler.jsonc           # Cloudflare Workers (static assets) config
 ```
@@ -54,7 +57,7 @@ bun run cf:deploy      # build + wrangler deploy to Cloudflare Workers
 
 ## CHANGELOG
 
-- **WIP**
+- **1.0.0** 2026-12-15 _First Official Release_
 
 ## License
 

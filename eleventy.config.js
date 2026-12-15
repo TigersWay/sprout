@@ -28,6 +28,8 @@ export default async function (eleventyConfig) {
 
   // Filters
   eleventyConfig.addFilter('dateOnly', filters.dateOnly);
+  eleventyConfig.addFilter('rfc822', filters.rfc822);
+  eleventyConfig.addFilter('absoluteUrls', filters.absoluteUrls);
 
   // Static resources
   eleventyConfig.addPassthroughCopy({ 'sites/_theme/static': '.' });
@@ -47,8 +49,28 @@ export default async function (eleventyConfig) {
       collectionApi.getFilteredByTags(language, 'blog').sort((a, b) => b.date - a.date)
     );
   }
+  // Sitemap: one <url> per page, each listing all the language versions of that page (hreflang).
+  // Translations are matched by path: /en/docs/devices/ ⇄ /fr/docs/devices/ ⇄ /es/docs/devices/
+  eleventyConfig.addCollection('sitemap', (collectionApi) => {
+    const pages = new Map(); // '/docs/devices/' → [{ lang, url, lastmod }, …]
+    const add = (lang, url, lastmod) => {
+      const path = url.slice(lang.length + 1); // '/fr/docs/devices/' → '/docs/devices/'
+      pages.set(path, [...(pages.get(path) ?? []), { lang, url, lastmod }]);
+    };
 
-  // eleventyConfig.setServerOptions({ logLevel: 'silent' }); // Turns off all node console output (Dev Server v3.0.0-alpha.18)
+    for (const lang of languages) add(lang, `/${lang}/`); // homepages are excluded from collections
+    for (const { url, date, data } of collectionApi.getAll()) {
+      // lastmod only where the date is a real one (blog front-matter), not a file date
+      if (languages.includes(data.lang)) add(data.lang, url, data.tags?.includes('blog') ? date : undefined);
+    }
+
+    return [...pages.values()].flatMap((versions) => {
+      versions.sort((a, b) => languages.indexOf(a.lang) - languages.indexOf(b.lang));
+      const fallback = versions.find((v) => v.lang === languages[0]) ?? versions[0];
+      const alternates = [...versions.map(({ lang, url }) => ({ lang, url })), { lang: 'x-default', url: fallback.url }];
+      return versions.map(({ url, lastmod }) => ({ url, lastmod, alternates }));
+    });
+  });
 
   // Dev server: `logLevel: 'silent'` mutes the per-file chatter (Tailwind/esbuild rewrite assets on every edit),
   // but it also mutes the "Server at ..." line. `messageOnStart` is still called when silent (only its return

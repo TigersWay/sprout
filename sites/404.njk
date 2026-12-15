@@ -1,0 +1,14 @@
+---
+pagination: { data: notFound, size: 1, alias: nf }
+permalink: "{{ nf.permalink }}"
+eleventyExcludeFromCollections: true
+eleventyComputed:
+  lang: "{{ nf.lang }}"
+  title: "{{ nf.title | safe }}"
+---
+<section class="py-24 text-center">
+  <p class="eyebrow">404</p>
+  <h1 class="mt-4 text-5xl font-bold">{{ nf.title }}</h1>
+  <p class="mx-auto mt-6 max-w-xl text-lg text-(--ink-soft)">{{ nf.text }}</p>
+  <a href="/{{ nf.lang }}/" class="mt-8 inline-block rounded-(--radius) bg-(--leaf-dark) px-6 py-3 font-semibold text-white hover:bg-(--ink)">{{ nf.home }}</a>
+</section>

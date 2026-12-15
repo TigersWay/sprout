@@ -1,5 +1,8 @@
-import { dateOnly } from './filters/dates.js';
+import { dateOnly, rfc822 } from './filters/dates.js';
+import { absoluteUrls } from './filters/urls.js';
 
 export default {
-  dateOnly
+  dateOnly,
+  rfc822,
+  absoluteUrls
 };

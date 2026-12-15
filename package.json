@@ -10,7 +10,7 @@
     "i18n",
     "multi-language"
   ],
-  "version": "0.0.0",
+  "version": "1.0.0",
   "license": "MIT",
   "author": "Ben Michaud <ben@tigersway.net>",
   "type": "module",
