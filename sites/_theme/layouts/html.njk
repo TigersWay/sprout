@@ -8,6 +8,10 @@
   <link rel="preload" as="font" type="font/woff2" crossorigin href={{ assets['inter-latin-wght-normal.woff2'] }}>
   <title>{{ title + ' | ' if title }}{{ site.title or (pkg.name + ' v' + pkg.version) }}</title>
   <meta name="description" content="{{ meta.description[lang] }}">
+  <meta property="og:title" content="Sprout — Eleventy Starter" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://sprout.tigersway.dev/" />
+  <meta property="og:image" content="https://sprout.tigersway.dev/images/og-en.jpg" />
   <meta name="generator" content="Eleventy v{{ eleventy.version }}">
   <link rel="canonical" href="{{ meta.url }}{{ canonical or page.url }}" />
   <link rel="alternate" type="application/rss+xml" title="Sprout — Blog" href="/{{ lang or defaultLanguage }}/blog/rss.xml" />
